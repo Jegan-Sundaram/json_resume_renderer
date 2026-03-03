@@ -1,0 +1,130 @@
+{
+   "name":"Arjun Mehta",
+   "personal_details":{
+      "email":"arjun.mehta.dev@outlook.com",
+      "phone_number":7812459036,
+      "links":{
+         "linkedin":"https://www.linkedin.com/in/arjun-mehta-dev/",
+         "github":"https://github.com/arjunmehta-tech",
+         "leetcode":"https://leetcode.com/u/arjun_mehta_codes/",
+         "blogs":"https://dev.to/arjunwrites"
+      }
+   },
+   "professional_summary":"Full Stack Engineer with deep expertise in building cloud-native applications using Node.js and Go. Strong experience in event-driven architectures, distributed caching strategies, and designing high-throughput systems. Skilled in implementing secure authentication mechanisms and deploying scalable microservices across hybrid cloud environments. Passionate about performance tuning, observability, and infrastructure automation.",
+   "work_experience":[
+      {
+         "company":"Infosys",
+         "designation":"Lead Backend Engineer",
+         "location":"Bangalore, India",
+         "start_date":"2022-04",
+         "end_date":"Present",
+         "highlights":[
+            "Architected a high-performance API gateway using Go and gRPC to handle over 2 million daily requests.",
+            "Designed an event-driven microservices ecosystem using Kafka and Redis Streams for real-time analytics processing.",
+            "Implemented distributed tracing with OpenTelemetry to improve debugging and system visibility.",
+            "Optimized PostgreSQL query performance by introducing indexing strategies and partitioned tables.",
+            "Led migration of legacy monolithic services to containerized workloads running on managed cloud clusters.",
+            "Built CI/CD pipelines integrating automated security scans and performance benchmarks.",
+            "Introduced rate limiting and API throttling mechanisms to protect backend services.",
+            "Mentored junior engineers and conducted internal system design workshops."
+         ]
+      },
+      {
+         "company":"Zoho Corporation",
+         "designation":"Software Developer Intern",
+         "location":"Coimbatore, India",
+         "start_date":"2021-05",
+         "end_date":"2021-11",
+         "highlights":[
+            "Developed RESTful endpoints using Spring Boot and integrated them with internal CRM systems.",
+            "Improved database performance by refactoring ORM queries and reducing redundant joins."
+         ]
+      }
+   ],
+   "skills":{
+      "languages":[
+         "Go",
+         "TypeScript"
+      ],
+      "libraries":[
+         "Express.js",
+         "Gin",
+         "Spring Boot",
+         "gRPC",
+         "OpenTelemetry",
+         "Passport.js",
+         "Bcrypt",
+         "Keycloak"
+      ],
+      "tools_and_softwares":[
+         "Ubuntu",
+         "Podman",
+         "Nomad",
+         "Terraform",
+         "Elastic Stack",
+         "Datadog",
+         "DigitalOcean",
+         "Google Cloud Platform",
+         "RabbitMQ",
+         "Metabase",
+         "Ansible",
+         "Vault",
+         "Nginx",
+         "HAProxy",
+         "CircleCI",
+         "GitLab CI"
+      ],
+      "databases":[
+         "MariaDB",
+         "Cassandra",
+         "DynamoDB",
+         "CockroachDB"
+      ]
+   },
+   "education":[
+      {
+         "university_name":"National Institute of Technology, Surathkal",
+         "department":"Computer Science and Engineering",
+         "start_date":"2018",
+         "end_date":"2022",
+         "cgpa":"9.2"
+      }
+   ],
+   "projects":[
+      {
+         "name":"Real-Time Fraud Detection System (2024)",
+         "description":[
+            "Built a streaming fraud detection engine using Apache Flink and rule-based scoring mechanisms to identify suspicious financial transactions in milliseconds."
+         ]
+      },
+      {
+         "name":"Cloud Cost Optimization Dashboard (2025)",
+         "description":[
+            "Developed a multi-cloud cost analysis tool aggregating billing APIs and providing predictive cost-saving recommendations using regression models."
+         ]
+      },
+      {
+         "name":"Serverless Task Automation Platform (2023)",
+         "description":[
+            "Created a low-code workflow builder allowing teams to define automation pipelines deployed on serverless infrastructure."
+         ]
+      },
+      {
+         "name":"Secure File Sharing Portal (2022)",
+         "description":[
+            "Designed an encrypted file transfer system with expiring download links and role-based access controls."
+         ]
+      },
+      {
+         "name":"Interactive API Testing Toolkit (2021)",
+         "description":[
+            "Developed a browser-based API client supporting GraphQL and REST with environment-based request configuration."
+         ]
+      }
+   ],
+   "achievementss":[
+      "Awarded Tech Excellence Award for delivering a mission-critical migration project ahead of schedule.",
+      "Secured first place in a national-level hackathon focused on scalable fintech solutions.",
+      "Recognized as Emerging Leader in Engineering Excellence program."
+   ]
+}
